@@ -1,0 +1,269 @@
+{
+ "id": "k01",
+ "titel": "Kapitel 1 – Allein im Dunkeln",
+ "intro": "<p>Willkommen in der East Side! Wir starten mit dem Heimweg, der schiefgeht. Jede Aufgabe hat ihren eigenen Job: Figuren, Reihenfolge, Zitate, Gegensätze, Rätsel und am Schluss eine Frage, bei der du selbst denkst.</p>",
+ "buch": "nein",
+ "bloecke": [
+  {
+   "typ": "aufgabe",
+   "ex": {
+    "id": "k01-wer",
+    "typ": "zuordnen",
+    "titel": "Wer ist wer?",
+    "auftrag": "Welche Figur ist gemeint?",
+    "kategorien": [
+     "Ponyboy",
+     "Soda",
+     "Darry",
+     "Two-Bit",
+     "Steve",
+     "Dally",
+     "Johnny"
+    ],
+    "items": [
+     {
+      "t": "Ist 14, liebt Filme und Bücher und hat gute Noten.",
+      "k": "Ponyboy"
+     },
+     {
+      "t": "Fast 17, grinst immer und hat die Schule abgebrochen.",
+      "k": "Soda"
+     },
+     {
+      "t": "20 Jahre alt, arbeitet viel, ist streng und hat eisblaugrüne Augen.",
+      "k": "Darry"
+     },
+     {
+      "t": "Der Witzbold der Gang, klaut gern Dinge und hat ein Schnappmesser.",
+      "k": "Two-Bit"
+     },
+     {
+      "t": "Autokenner, Sodas bester Freund, mag Pony nicht besonders.",
+      "k": "Steve"
+     },
+     {
+      "t": "Hat drei Jahre in New York gelebt und war gerade im Gefängnis.",
+      "k": "Dally"
+     },
+     {
+      "t": "Der Kleinste der Gang, wird zu Hause geschlagen.",
+      "k": "Johnny"
+     }
+    ],
+    "buch": "nein"
+   }
+  },
+  {
+   "typ": "aufgabe",
+   "ex": {
+    "id": "k01-reihe",
+    "typ": "reihenfolge",
+    "titel": "Der Überfall in der richtigen Reihenfolge",
+    "auftrag": "Bring die Ereignisse in die richtige Reihenfolge, von früh bis spät.",
+    "oben": "zuerst",
+    "unten": "zuletzt",
+    "items": [
+     "Pony verlässt das Kino und läuft allein nach Hause.",
+     "Ein roter Corvair fährt vorbei und hält an.",
+     "Die Socs kreisen Pony ein und der Blonde zieht ein Messer.",
+     "Pony wird festgehalten und beisst jemandem in die Hand.",
+     "Die Gang taucht auf und die Socs rennen weg.",
+     "Darry zieht Pony auf die Füsse.",
+     "Darry hält Pony eine Standpauke und Soda stellt sich vor ihn."
+    ],
+    "buch": "nein"
+   }
+  },
+  {
+   "typ": "aufgabe",
+   "ex": {
+    "id": "k01-zitat",
+    "typ": "zuordnen",
+    "titel": "Wer sagt das?",
+    "auftrag": "Ordne jedes Zitat der richtigen Person zu.",
+    "kategorien": [
+     "Ein Soc",
+     "Soda",
+     "Darry",
+     "Dally",
+     "Two-Bit",
+     "Steve"
+    ],
+    "items": [
+     {
+      "t": "«Kleiner Haarschnitt gefällig, Greaser?»",
+      "k": "Ein Soc"
+     },
+     {
+      "t": "«Lass meinen kleinen Bruder in Ruhe, hörst du?»",
+      "k": "Soda"
+     },
+     {
+      "t": "«Nein, du denkst überhaupt nie.»",
+      "k": "Darry"
+     },
+     {
+      "t": "«Gute Führung. Bin früher rausgekommen.»",
+      "k": "Dally"
+     },
+     {
+      "t": "«Kein schlechter Schnitt. Sieht verschärft aus.»",
+      "k": "Two-Bit"
+     },
+     {
+      "t": "«Was hattest du hier eigentlich zu suchen, allein auf weiter Flur?»",
+      "k": "Steve"
+     }
+    ],
+    "buch": "nein"
+   }
+  },
+  {
+   "typ": "aufgabe",
+   "ex": {
+    "id": "k01-wf",
+    "typ": "wf",
+    "titel": "Zwei Welten",
+    "auftrag": "Greasers gegen Socs: Wahr oder falsch?",
+    "aussagen": [
+     {
+      "s": "Die Greasers wohnen im Osten der Stadt, die Socs im Westen.",
+      "a": true
+     },
+     {
+      "s": "Die Socs tragen Lederjacken und stecken die Hemden nicht in die Hose.",
+      "a": false,
+      "warum": "Das beschreibt die Greasers. Die Socs tragen zum Beispiel teure Hemden."
+     },
+     {
+      "s": "Pony merkt zu spät, dass er in Gefahr ist.",
+      "a": true
+     },
+     {
+      "s": "Die Greasers wehren sich nie, wenn die Socs jemanden angreifen.",
+      "a": false,
+      "warum": "Die Gang kommt Pony zu Hilfe und vertreibt die Socs."
+     },
+     {
+      "s": "Soda stellt sich schützend vor Pony, wenn Darry schimpft.",
+      "a": true
+     }
+    ],
+    "buch": "nein"
+   }
+  },
+  {
+   "typ": "aufgabe",
+   "ex": {
+    "id": "k01-kreuz",
+    "typ": "kreuzwort",
+    "titel": "Kreuzworträtsel East Side",
+    "auftrag": "Trag die Begriffe ein. Umlaute gibt es hier keine.",
+    "woerter": [
+     {
+      "wort": "HAARSCHNITT",
+      "hinweis": "Das «Angebot» der Socs, das niemand haben will.",
+      "x": 2,
+      "y": 4,
+      "r": "h"
+     },
+     {
+      "wort": "GREASER",
+      "hinweis": "So werden die Jungs aus dem Osten wegen ihrer geölten Haare genannt.",
+      "x": 5,
+      "y": 3,
+      "r": "v"
+     },
+     {
+      "wort": "CORVAIR",
+      "hinweis": "Rotes Auto, aus dem die Angreifer steigen.",
+      "x": 7,
+      "y": 4,
+      "r": "v"
+     },
+     {
+      "wort": "MESSER",
+      "hinweis": "Der Blonde zieht eines aus der Gesässtasche.",
+      "x": 0,
+      "y": 9,
+      "r": "h"
+     },
+     {
+      "wort": "MADRAS",
+      "hinweis": "Teures Hemd, das einer der Socs trägt.",
+      "x": 3,
+      "y": 0,
+      "r": "v"
+     },
+     {
+      "wort": "KNAST",
+      "hinweis": "Dort war Dally, bis er wegen guter Führung früher rauskam.",
+      "x": 9,
+      "y": 3,
+      "r": "v"
+     },
+     {
+      "wort": "OSTEN",
+      "hinweis": "Himmelsrichtung, in der die Greasers wohnen.",
+      "x": 11,
+      "y": 2,
+      "r": "v"
+     },
+     {
+      "wort": "SOCS",
+      "hinweis": "Die Reichen aus dem Westen (Kurzform).",
+      "x": 2,
+      "y": 7,
+      "r": "h"
+     }
+    ],
+    "breite": 13,
+    "hoehe": 11,
+    "buch": "nein"
+   }
+  },
+  {
+   "typ": "aufgabe",
+   "ex": {
+    "id": "k01-text",
+    "typ": "text",
+    "titel": "Pony und Darry",
+    "aura": 150,
+    "auftrag": "Pony fühlt sich von Darry oft nicht verstanden. Beantworte die drei Fragen in ein bis zwei Sätzen. Die Rechtschreibung ist egal.",
+    "felder": [
+     {
+      "label": "1. Was wirft Darry Pony nach dem Überfall vor?",
+      "zeilen": 3
+     },
+     {
+      "label": "2. Wie reagiert Soda darauf und warum?",
+      "zeilen": 3
+     },
+     {
+      "label": "3. Was würdest du an Ponys Stelle tun oder sagen?",
+      "zeilen": 3
+     }
+    ],
+    "bewertung": {
+     "kriterien": [
+      {
+       "text": "Es ist erkennbar, dass Darry Pony vorwirft, nicht zu denken, unvorsichtig oder allein unterwegs gewesen zu sein oder kein Messer dabeigehabt zu haben.",
+       "punkte": 2
+      },
+      {
+       "text": "Es ist erkennbar, dass Soda Pony verteidigt und Darry bremst, zum Beispiel weil Pony nichts dafür kann oder ein Messer die Lage verschlimmert hätte.",
+       "punkte": 2
+      },
+      {
+       "text": "Die Antwort auf Frage 3 ist eine eigene, nachvollziehbare Reaktion auf die Situation (zum Beispiel Zuhören, Widerspruch, Gespräch suchen) und passt zur Lage von Pony.",
+       "punkte": 2
+      }
+     ],
+     "muster": "Darry sagt, Pony denke nie, sei allein unterwegs gewesen und hätte wenigstens ein Messer mitnehmen können. Soda springt für Pony ein: Pony kann nichts dafür, dass die Socs Greasers angreifen, und mit Messer wäre es noch gefährlicher gewesen. Eigene Meinung: zum Beispiel Darry ruhig sagen, dass die Vorwürfe wehtun, oder mit Soda reden.",
+     "hinweis": "Denk an die Szene nach dem Überfall, als alle zusammensitzen."
+    },
+    "buch": "nein"
+   }
+  }
+ ]
+}
