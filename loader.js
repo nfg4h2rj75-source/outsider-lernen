@@ -1,7 +1,7 @@
 /* Lädt die Skripte in der richtigen Reihenfolge. */
 (function () {
-  const sb = window.CONFIG && window.CONFIG.speicher === "supabase" ? ["assets/vendor/supabase.js"] : [];
-  const files = sb.concat(["assets/core.js", "assets/exercises.js", "assets/outsiders-core.js", "kurse/outsiders.js"]).concat(window.PAGE_SCRIPTS || []);
+  const sb = window.CONFIG && window.CONFIG.speicher === "supabase" ? ["supabase.js"] : [];
+  const files = sb.concat(["core.js", "exercises.js", "outsiders-core.js", "kurs-outsiders.js"]).concat(window.PAGE_SCRIPTS || []);
   (function next(i) {
     if (i >= files.length) return;
     const s = document.createElement("script");

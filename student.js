@@ -103,7 +103,7 @@
       card.append(h("div", { class: "stack" }, inp, h("button", { class: "btn primary", onclick: go }, "Los geht's →")), h("p", { class: "muted small" }, "Testmodus ohne Server."));
     }
     app.innerHTML = "";
-    app.append(h("section", { class: "login" }, h("div", { class: "login-art" }, h("img", { src: "assets/bilder/cover-outsider.jpg", alt: "Buchcover «Die Outsider»", style: "max-width:260px;width:60%;border-radius:6px;box-shadow:0 12px 34px rgba(0,0,0,.3);transform:rotate(-3deg)" }), h("p", { class: "muted small", style: "text-align:center" }, "Cover: dtv")), card));
+    app.append(h("section", { class: "login" }, h("div", { class: "login-art" }, h("img", { src: "cover-outsider.jpg", alt: "Buchcover «Die Outsider»", style: "max-width:260px;width:60%;border-radius:6px;box-shadow:0 12px 34px rgba(0,0,0,.3);transform:rotate(-3deg)" }), h("p", { class: "muted small", style: "text-align:center" }, "Cover: dtv")), card));
   }
 
   /* ---------- Startseite ---------- */
@@ -122,10 +122,10 @@
     }
     app.append(h("section", { class: "wrap" },
       h("div", { class: "hero" },
-        h("img", { src: "assets/bilder/cover-outsider.jpg", alt: "Buchcover «Die Outsider»" }),
+        h("img", { src: "cover-outsider.jpg", alt: "Buchcover «Die Outsider»" }),
         h("div", {}, h("h1", {}, K.titel), h("p", {}, K.untertitel), h("p", { class: "quelle" }, "Cover: dtv"),
           h("div", { class: "goal" }, h("b", {}, `${r.icon} ${r.titel}`), h("div", { class: "bar" }, h("i", { style: `width:${pct}%` })), h("small", {}, `${P.aura.toLocaleString("de-CH")} Aura gesammelt`)))),
-      h("figure", { class: "gang" }, h("img", { src: "assets/bilder/gang.jpg", alt: "Die Gang: Steve, Darry, Johnny, Dally, Ponyboy, Soda und Two-Bit" })),
+      h("figure", { class: "gang" }, h("img", { src: "gang.jpg", alt: "Die Gang: Steve, Darry, Johnny, Dally, Ponyboy, Soda und Two-Bit" })),
       h("h2", {}, "Deine Kapitel"),
       h("p", { class: "muted" }, "Lies zuerst das Kapitel im Buch. Dann löst du die Aufgaben hier. Neue Kapitel schaltet deine Lehrperson frei."),
       grid,
