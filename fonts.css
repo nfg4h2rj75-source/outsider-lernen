@@ -1,0 +1,14 @@
+/* Schriften lokal eingebunden (kein Google-Server nötig – datenschutzfreundlich, funktioniert offline). Lizenz: SIL Open Font License. */
+@font-face{font-family:"Fraunces";font-weight:500;font-style:normal;font-display:swap;src:url(fraunces-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:600 700;font-style:normal;font-display:swap;src:url(fraunces-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:800 900;font-style:normal;font-display:swap;src:url(fraunces-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400 600;font-style:normal;font-display:swap;src:url(jetbrains-mono-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:700 900;font-style:normal;font-display:swap;src:url(jetbrains-mono-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Lexend";font-weight:300 500;font-style:normal;font-display:swap;src:url(lexend-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-style:normal;font-display:swap;src:url(lexend-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Lexend";font-weight:700 900;font-style:normal;font-display:swap;src:url(lexend-latin-700-normal.woff2) format("woff2")}
+/* Hauptschrift: Avenir Next Condensed (auf Mac/iPad vorinstalliert, wird direkt vom Gerät genommen).
+   Ersatz auf anderen Geräten und in den PDFs: Barlow Semi Condensed (SIL Open Font License). */
+@font-face{font-family:"Barlow Semi Condensed";font-weight:300 500;font-style:normal;font-display:swap;src:url(barlow-semi-condensed-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-style:normal;font-display:swap;src:url(barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700 900;font-style:normal;font-display:swap;src:url(barlow-semi-condensed-latin-700-normal.woff2) format("woff2")}
