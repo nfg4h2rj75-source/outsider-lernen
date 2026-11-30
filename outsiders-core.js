@@ -8,8 +8,8 @@
 
   /* ---------- Regeln ---------- */
   LP.AURA = {
-    proFehler: [100, 90, 80, 70, 60],   // 0 Fehler = 100, … ab 4 Fehlern = 60
-    mitAufdecken: 50,
+    proFehler: [100, 80, 60, 40, 20],   // 0 Fehler = 100, 1 = 80, 2 = 60, 3 = 40, ab 4 Fehlern = 20
+    mitAufdecken: 10,
     textMax: 150,                        // Standard für Textaufgaben (pro Aufgabe einstellbar: ex.aura)
     kapitelBonus: 50,
     serieBonus: 30,
