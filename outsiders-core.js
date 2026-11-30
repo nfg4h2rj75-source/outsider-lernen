@@ -154,7 +154,7 @@
     const zeigeErgebnis = (r) => {
       res.innerHTML = "";
       const voll = r.punkte >= r.max;
-      res.append(h("div", { class: "bew-head" }, h("b", {}, `${r.punkte} von ${r.max} Punkten`), h("span", { class: "muted" }, ` · Versuch ${r.versuch} von ${r.versucheMax || 2}` + (r.test ? " · Testmodus" : ""))));
+      res.append(h("div", { class: "bew-head" }, h("b", {}, `${r.punkte} von ${r.max} Punkten`), h("span", { class: "muted" }, ` · Versuch ${r.versuch ?? (stf()?.versuche?.length || 1)} von ${r.versucheMax || 2}` + (r.test ? " · Testmodus" : ""))));
       if (r.stark) res.append(h("p", { class: "bew-s" }, "👍 " + r.stark));
       if (r.fehlt) res.append(h("p", { class: "bew-f" }, "🔎 " + r.fehlt));
       if (r.tipp) res.append(h("p", { class: "bew-t" }, "💡 " + r.tipp));
